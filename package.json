@@ -1,0 +1,16 @@
+{
+  "name": "future-mcq",
+  "version": "1.0.0",
+  "description": "Extract MCQs from PDF",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "pdf-parse": "^1.1.1",
+    "mammoth": "^1.6.0",
+    "tesseract.js": "^5.0.0",
+    "pdf-to-png-converter": "^3.0.0"
+  }
+}

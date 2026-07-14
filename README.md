@@ -6,8 +6,13 @@ This repository is built with strict enterprise engineering standards, focusing 
 
 ```mermaid
 graph TD
-    A[Client] --> B(Application Container)
-    B --> C{Core Logic}
+    A[User / CLI] -->|Input PDF| B(index.js: main)
+    B --> C{File Exists?}
+    C -- Yes --> D[ocrPdf: Extract Text via Tesseract]
+    D --> E[parseMCQs: Parse into JSON]
+    E --> F[Output: output.json]
+    C -- No --> G[Error Handling]
+    B -. Error .-> G
 ```
 
 ## 🚀 Setup Instructions
@@ -32,8 +37,13 @@ This repository is built with strict enterprise engineering standards, focusing 
 
 ```mermaid
 graph TD
-    A[Client] --> B(Application Container)
-    B --> C{Core Logic}
+    A[User / CLI] -->|Input PDF| B(index.js: main)
+    B --> C{File Exists?}
+    C -- Yes --> D[ocrPdf: Extract Text via Tesseract]
+    D --> E[parseMCQs: Parse into JSON]
+    E --> F[Output: output.json]
+    C -- No --> G[Error Handling]
+    B -. Error .-> G
 ```
 
 ## 🚀 Setup Instructions
